@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Validação Inteligente de Documentos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/x-icon" href="../assets/siteicon.png">
+</head>
+<body>
+
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="../assets/background_front.mp4" type="video/mp4" />
+  </video>
+
+  <!-- Camada escura -->
+  <div class="overlay"></div>
+
+  <!-- Header -->
+  <header class="top-header">
+    <a
+      href="https://grupofacil.net.br/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img
+        src="../assets/grupofacillogo.png"
+        alt="Logo Grupo Fácil"
+        class="header-logo"
+      />
+    </a>
+
+    <a
+      href="https://github.com/Luiz-Display"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img
+        src="../assets/githubprofile.jpg"
+        alt="Perfil GitHub"
+        class="header-avatar"
+      />
+    </a>
+  </header>
+
+  <!-- Área principal -->
+  <main class="container" id="hero">
+    <input
+      type="file"
+      id="fileInput"
+      accept=".pdf,.png,.jpg,.jpeg"
+      hidden
+    />
+
+    <button
+      class="upload-button"
+      id="uploadButton"
+      aria-label="Selecionar documento"
+    >
+      +
+    </button>
+  </main>
+
+  <!-- Modal -->
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+
+      <h2>Resultado da Validação</h2>
+
+      <div id="loading" class="loading">
+        Analisando documento...
+      </div>
+
+      <pre id="resultText"></pre>
+
+      <div class="modal-actions">
+  <button id="downloadPdf" class="download-button">
+    Baixar PDF
+  </button>
+
+  <button id="closeModal" class="close-button">
+    Fechar
+  </button>
+</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
